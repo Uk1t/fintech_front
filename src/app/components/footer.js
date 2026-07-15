@@ -40,8 +40,7 @@ export async function Footer() {
                         © 2024 «ФинтехИнвест». Все права защищены.
                     </p>
                     <div className="flex flex-col max-lg:hidden text-t3">
-                        <Link href="/#">Политика конфиденциальности</Link>
-                        <Link href="/privacy">Пользовательское соглашение</Link>
+                        <Link href="/privacy">Политика конфиденциальности</Link>
                     </div>
                 </div>
                 <hr className="lg:hidden" />

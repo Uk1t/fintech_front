@@ -44,7 +44,7 @@ export const Header = ({ links = [], company = {} }) => {
                     </Link>
                     <nav className={'hidden lg:flex gap-2 ml-auto bg-dop-bg text-white-t uppercase rounded-full'}>
                         {links.map((item, index) => (
-                            <Link href={`#${item.link}`}
+                            <Link href={`/#${item.link}`}
                                   className={`py-5 px-8 transition-colors duration-300 rounded-full select-none hover:bg-purple-b ${activeAnchor === item.link ? 'bg-purple-b' : ''}`}
                                   key={item.id}>{item.name}</Link>
                         ))}

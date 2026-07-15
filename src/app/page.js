@@ -7,7 +7,7 @@ import { API_URL } from "@/constants";
 
 async function fetchContent() {
     const response = await fetch(`${API_URL}/block/all`,{
-        cache: 'force-cache',
+        cache: 'no-store',
         next: { revalidate: 3600 }});
     return response.json();
 }
